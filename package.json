@@ -40,7 +40,7 @@
     "rxjs": "^7.8.2"
   },
   "devDependencies": {
-    "@nestjs/cli": "^11.0.0",
+    "@nestjs/cli": "^12.1.0",
     "@nestjs/testing": "^11.2.9",
     "@types/jest": "^29.5.14",
     "@types/js-yaml": "^4.0.9",
